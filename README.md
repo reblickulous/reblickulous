@@ -1,4 +1,3 @@
-Jeff Blickman
 I work in early-stage venture and special situations investing. Lately, I've been spending a lot of time building AI tools that make origination and deal work faster and more rigorous — think automated outreach, due diligence, market research, CRM automation, and whatever else helps accelerate our team. In addition, I've been keeping my product muscles in shape and will be adding some side projects here too.
 
 What's Here
